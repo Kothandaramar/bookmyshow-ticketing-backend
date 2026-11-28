@@ -27,6 +27,7 @@ python src/app.py
 ## Files
 
 - `docs/schema.md` — entities, attributes, sample entries, normalization and locking explanation
+- `docs/BookMyShow_Ticketing_Backend.pdf` — PDF submission document
 - `sql/01_schema.sql` — directly executable MySQL schema and sample rows
 - `sql/02_shows_on_date.sql` — P2 parameterized show listing query
 - `sql/03_expire_holds.sql` — timed hold expiry worker
